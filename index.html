@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frutiger Downloader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="Top">
+            <p class="TOP2">Download YT Videos</p>
+            <p style="margin-top: 6px; font-size: 13px; text-shadow: none;">Simple, 100% Free. 0% Ads. 100% Fast</p>
+        </div>
+
+        <div class="form-container">
+            <form action="/download" method="POST">
+                <div class="input-group">
+                    <label for="url">YouTube Video URL</label>
+                    <input type="url" id="url" name="url" placeholder="Paste YouTube link here..." required autocomplete="off">
+                </div>
+                <button type="submit" id="btn-add">Download Video</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
